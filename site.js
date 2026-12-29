@@ -3,49 +3,74 @@
 const wechat = 'Dyl20439';
 const works = [
   {
-    id: 'coast', title: '海风来信', type: '油画', medium: '布面油画',
-    alt: '落日照亮松树下的蓝色海湾与白帆',
-    description: '松枝下留一片金色的海，远处只点一叶白帆。可以从一张旅行照片开始，选定想留住的季节与光线。'
+    id: 'ribbon', title: '瓶口的红结', category: '花卉',
+    alt: '系着红丝带的玻璃瓶里插着几枝玫瑰，一枝花横卧在桌面',
+    story: '搬家的最后一晚，母亲从空柜子里翻出一截红丝带。那是女儿小时候扎辫子用的。她把它系在花瓶上，试了两次，手指还记得当年那个蝴蝶结。第二天，女儿抱着这瓶花，第一个走进了新家。'
   },
   {
-    id: 'portrait', title: '凝望', type: '素描', medium: '炭笔素描',
-    alt: '侧身垂眸的女子，散发以炭笔勾勒',
-    description: '碎发掠过眉梢，光沿着鼻梁落下来。挑一张神态最像本人的照片，让目光和嘴角的细微变化成为画面的中心。'
+    id: 'moon', title: '月亮的花店', category: '人物',
+    alt: '银发女子坐在弯月上，长裙垂入脚下的玫瑰丛',
+    story: '月亮上的花店只在夜里开门。有人托她送一束花给远方的人，却忘了写地址。她坐在月牙上想了想，拆开花束，沿着一扇扇亮灯的窗台，各放了一朵。那晚，有个人终于等到了回音。'
   },
   {
-    id: 'wood', title: '云中鹤', type: '镌刻', medium: '木质浮雕',
-    alt: '深色木牌上展翅的鹤与流云',
-    description: '羽翼顺着木纹舒展，流云在刀痕间起伏。可以把家人偏爱的花鸟、山水，刻成案头的一方小景。'
+    id: 'snow', title: '一蓝一绿', category: '动物',
+    alt: '一只蓝绿异瞳的白猫从暗色背景里仰起头',
+    story: '小满给白猫画肖像，蓝铅笔刚涂完一只眼睛就断了。她只好拿起绿色的，刚要落笔，又不放心地凑近看了看。白猫也仰起脸来。原来这么多年，她头一回把它的眼睛画对了。'
   },
   {
-    id: 'paper', title: '双燕归', type: '剪纸', medium: '单色剪纸',
-    alt: '朱红剪纸里两只燕子穿过繁花',
-    description: '两只燕子穿过花枝，围出一个圆。可以把相识那一季的花、两个人的名字或纪念日藏进枝叶间。'
+    id: 'iris', title: '雨后翻页', category: '花卉',
+    alt: '紫色鸢尾斜伸在青绿、明黄与粉紫交错的色块之间',
+    story: '一场雨打湿了窗台上的画册。水沿着书脊往下淌，把前一页的晚霞洇进了后一页的池塘。等纸张晾干，那个总夹着书签的折角，开出了一朵深紫色的鸢尾。'
   },
   {
-    id: 'peony', title: '春信', type: '油画', medium: '布面油画',
-    alt: '油画中盛开的浅杏色牡丹，层层花瓣映着浓绿枝叶',
-    description: '杏白的花瓣一层一层叠起，叶片里藏着深青。选一朵对你有意义的花，再依照家里的墙色与光线，调出属于它的颜色。'
+    id: 'garden', title: '闭园以后', category: '人物',
+    alt: '浅色半身雕像微微低头，四周簇拥着粉色与紫色的玫瑰',
+    story: '园丁每晚落锁前，都要把那枝挨着雕像的玫瑰轻轻拨开，免得刺尖划伤石头的脸。清晨回来，花又贴在了她唇边。后来他在泥地上做了记号。花枝没动，倒是那张脸，一夜比一夜低。'
   },
   {
-    id: 'cat', title: '抬头的瞬间', type: '素描', medium: '铅笔素描',
-    alt: '一只长毛猫抬头看向窗边的铅笔肖像',
-    description: '一根翘起的胡须，眼睛里一点窗光。用几张日常照片，记下它听到你回家时特有的神情。'
+    id: 'falls', title: '水声里的话', category: '风物',
+    alt: '山崖间白瀑直落，水面上一叶小舟靠近飞溅的浪花',
+    story: '船到瀑布跟前，两个闹了别扭的孩子约好，趁水声最大时把心里话喊出来。谁也没听清对方喊了什么。回程的船刚靠岸，两人同时伸出手，要把口袋里最后一颗糖送给对方。'
   },
   {
-    id: 'carving', title: '松间行舟', type: '镌刻', medium: '黄铜镌刻',
-    alt: '黄铜圆牌上雕刻着远山、松树与一叶小舟',
-    description: '远山、小舟和一棵迎风的松，收在一枚圆牌上。可以选取故乡的一段山脊，或把一句短短的祝福留在背面。'
+    id: 'voyage', title: '第十三声钟响', category: '风物',
+    alt: '蓝黄帆船驶过浪尖，鲸鱼游在花环与钟面上方',
+    story: '钟敲过十二下，港口的船都睡了。只有一艘黄帆船还在等。等到鲸鱼从玫瑰上方游过，钟里才传出第十三声。那是海上多出来的一个小时，专门留给错过归期的人。'
   },
   {
-    id: 'fish', title: '莲池有余', type: '剪纸', medium: '单色剪纸',
-    alt: '两尾红色锦鲤游过镂空的莲叶',
-    description: '鱼尾和莲叶在纸上相连，光从细小的鳞片间透过。适合把对新居、团圆或新一年的祝愿剪进一张红纸。'
+    id: 'blossoms', title: '春分两色', category: '花卉',
+    alt: '深红与浅粉的两朵花相向盛开，绿叶从右侧舒展开来',
+    story: '姐妹俩分一盒颜料，姐姐挑走了红，妹妹只分到一点管口的余色。她往里调了许多白。傍晚，两人把画纸拼在一起，才发现同一株花上，一朵留着夕阳，一朵还带着早晨的雾。'
+  },
+  {
+    id: 'thread', title: '松开的红线', category: '人物',
+    alt: '羽翼下的大手垂下一缕红线，牵着仰望玫瑰的小小身影',
+    story: '长着翅膀的人每天牵动红线，教小小的旅人走路。有一天，线松了。旅人独自走出很远，又折回来，怀里抱着一朵几乎和自己一样大的玫瑰。这回，换他踮起脚去够那只手。'
+  },
+  {
+    id: 'nose', title: '再近一点', category: '动物',
+    alt: '小狗凑近镜头，圆眼睛下是一枚乌黑发亮的大鼻子',
+    story: '“再近一点。”她把相机支在长椅上，朝小狗招了招手。快门响过，照片里没有长椅，没有她，只有一枚湿漉漉的大鼻子。洗照片时，她偏偏把这一张放到了最大。'
+  },
+  {
+    id: 'cat-pair', title: '数到三', category: '动物',
+    alt: '两幅并排的猫咪头像，一只安静低头，另一只歪戴帽子眨眼吐舌',
+    story: '照相馆的师傅说，数到三，谁都不许眨眼。左边那位从一数到三，连胡子都没动一下。右边那位在二和三之间，歪了帽子，眨了眼，还来得及吐个舌头。师傅笑得忘了收钱。'
+  },
+  {
+    id: 'lantern', title: '灯下的小羊', category: '动物',
+    alt: '纸上弯角的小羊抬起前蹄，飘带间透出金色、粉色和绿色的光',
+    story: '停电的晚上，爷爷把一张剪了小羊的纸举到手电筒前。灯光从床头跑到墙角，小羊便驮着彩色的飘带翻过一座座枕头山。电来了，孩子悄悄伸出手，又把灯关了。'
+  },
+  {
+    id: 'water-meter', title: '水表走了一圈', category: '风物',
+    alt: '蓝色旧水表斜放在浅色纸面上，铜绿斑驳的表盖半开，露出红色指针',
+    story: '老院子一直空着，水表上的红针却隔几天就挪一点。她以为管子漏了，特意赶早回去看。隔壁的婆婆正拎着水壶，给墙根那排葱浇水。“你妈临走时说，你回来吃面，少不了这一口。”'
   }
 ];
-const featured = ['peony', 'portrait', 'carving', 'paper'];
+const featured = ['blossoms', 'falls', 'moon', 'iris'];
 const findWork = id => works.find(work => work.id === id);
-const artPath = id => './assets/' + id + (featured.includes(id) ? '-detail' : '') + '.webp';
+const artPath = id => './assets/works/' + id + '.jpeg';
 const $ = (selector, parent = document) => parent.querySelector(selector);
 const $$ = (selector, parent = document) => [...parent.querySelectorAll(selector)];
 const icon = name => `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
@@ -116,10 +141,10 @@ function stepSlide(direction) {
   const work = findWork(featured[slideIndex]);
   let next = $(`.slide[data-id="${work.id}"]`);
   if (!next) {
-    next = document.createElement('picture');
+    next = document.createElement('div');
     next.className = 'slide';
     next.dataset.id = work.id;
-    next.innerHTML = `<source media="(max-width: 700px)" srcset="${artPath(work.id)}"><img alt="${work.alt}" src="./assets/${work.id}.webp">`;
+    next.innerHTML = `<img alt="${work.alt}" src="${artPath(work.id)}">`;
     $('#paintings').append(next);
   }
   $$('.slide').forEach(slide => {
@@ -130,7 +155,7 @@ function stepSlide(direction) {
   hero.style.setProperty('--step', slideIndex);
   hero.dataset.slide = work.id;
   $('.caption').dataset.detail = work.id;
-  $('#caption').innerHTML = `《${work.title}》<i></i>${work.medium}`;
+  $('#caption').innerHTML = `《${work.title}》<i></i>读故事`;
 }
 $$('[data-dir]').forEach(btn => btn.addEventListener('click', () => stepSlide(Number(btn.dataset.dir))));
 function swipe(element, callback) {
@@ -154,16 +179,16 @@ function heartLabel(work) {
 }
 function renderCards(container, list) {
   container.innerHTML = list.map(work => `
-    <article class="piece">
+    <article class="piece" data-work="${work.id}">
       <button class="open-piece" data-detail="${work.id}" aria-haspopup="dialog">
-        <span class="picture"><img src="./assets/thumbs/${work.id}.webp" alt="${work.alt}" loading="lazy"></span>
-        <span class="metadata"><span class="work-name">${work.title}</span><span class="medium">${work.medium}</span></span>
+        <span class="picture"><img src="${artPath(work.id)}" alt="${work.alt}" loading="lazy"></span>
+        <span class="metadata"><span class="work-name">${work.title}</span><span class="medium">${work.category}<span class="read-story">读故事 ${icon('diagonal')}</span></span></span>
       </button>
       <button class="like icon-button" data-like="${work.id}" aria-label="${heartLabel(work)}" aria-pressed="${likes.has(work.id)}">${icon('heart')}</button>
     </article>`).join('');
 }
 function filteredWorks() {
-  return works.filter(work => filter === '全部' || work.type === filter);
+  return works.filter(work => filter === '全部' || work.category === filter);
 }
 function refreshSaved() {
   $('.saved-link i').hidden = likes.size === 0;
@@ -197,14 +222,14 @@ $('#browse').addEventListener('click', () => {
 $$('.filters button').forEach(btn => btn.addEventListener('click', () => {
   for (const b of $$('.filters button')) b.setAttribute('aria-pressed', b === btn);
   filter = btn.textContent;
-  renderCards($('#gallery'), filteredWorks());
+  renderGallery();
 }));
 
 function displayWork(work) {
   currentWork = work;
   $('#work-title').textContent = work.title;
-  $('#work-desc').textContent = work.description;
-  $('#work-category').textContent = work.medium;
+  $('#work-desc').textContent = work.story;
+  $('#work-category').textContent = work.category + ' · 画中故事';
   $('#work-image').src = artPath(work.id);
   $('#work-image').alt = work.alt;
   const like = $('#work-like');
@@ -259,30 +284,14 @@ document.addEventListener('keydown', e => {
   else if (hero.contains(document.activeElement) && !$('dialog[open]')) stepSlide(direction);
 });
 
-function updateReferences(id) {
-  const choices = works.filter(work => work.type === fields.type.value || fields.type.selectedIndex === 0);
-  fields.reference.replaceChildren(new Option('暂无参考', ''));
-  choices.forEach(w => fields.reference.add(new Option('《' + w.title + '》', w.id)));
-  fields.reference.value = id || '';
-}
+// The portfolio lists subjects. Only the customer selects a commission medium.
+for (const work of works) fields.reference.add(new Option('《' + work.title + '》', work.id));
+
 function startConsult(work) {
-  if (work) {
-    fields.type.value = work.type;
-    updateReferences(work.id);
-  } else if (!fields.reference.options.length) {
-    updateReferences();
-  }
+  if (work) fields.reference.value = work.id;
   consult.showModal();
   consult.scrollTop = 0;
 }
-fields.type.addEventListener('change', () => updateReferences());
-fields.reference.addEventListener('change', () => {
-  const work = findWork(fields.reference.value);
-  if (work) {
-    fields.type.value = work.type;
-    updateReferences(work.id);
-  }
-});
 $('#work-consult').addEventListener('click', () => startConsult(currentWork));
 $$('.wx-number').forEach(el => el.textContent = wechat);
 
@@ -318,7 +327,7 @@ document.addEventListener('click', e => {
   const data = target.dataset;
   if ('detail' in data) {
     detailList = saved.contains(target) ? [...likes].map(findWork) :
-      hero.contains(target) ? featured.map(findWork) : filteredWorks();
+      hero.contains(target) ? featured.map(findWork) : $('#gallery').contains(target) ? filteredWorks() : works;
     displayWork(findWork(data.detail));
   } else if ('like' in data) toggleLike(data.like);
   else if ('close' in data) target.closest('dialog').close();
@@ -326,6 +335,13 @@ document.addEventListener('click', e => {
   else if ('consult' in data) startConsult();
 });
 
-renderCards($('#gallery'), works);
+function renderGallery() {
+  const gallery = $('#gallery');
+  gallery.classList.toggle('complete', filter === '全部');
+  renderCards(gallery, filteredWorks());
+  if (filter === '全部') gallery.append($('#next-work').content.cloneNode(true));
+}
+
+renderGallery();
 refreshSaved();
 updateNavigation();
