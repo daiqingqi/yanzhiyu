@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f3">
+  <title>颜之语｜油画、素描、镌刻与剪纸定制</title>
+  <meta name="description" content="颜之语艺术品定制工作室。用油画、素描、镌刻和剪纸，收藏一幅风景、一个眼神、一段故事。浏览风格作品，微信咨询专属定制。">
+  <link rel="canonical" href="https://daiqingqi.github.io/yanzhiyu/">
+  <meta property="og:title" content="颜之语｜以艺为语，为你而作">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daiqingqi.github.io/yanzhiyu/">
+  <meta property="og:image" content="https://daiqingqi.github.io/yanzhiyu/assets/peony-detail.webp">
+  <meta property="og:description" content="从一个故事开始，定制一件属于你的艺术品。油画 · 素描 · 镌刻 · 剪纸">
+  <link rel="icon" href="./assets/seal.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="./assets/serif.woff" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="right" viewBox="0 0 24 24"><path d="M2 12h20m-7-7 7 7-7 7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.7 5.4c-2.5-2.6-6.4-1.9-8.7.9C9.7 3.5 5.8 2.8 3.3 5.4.9 7.9 1.2 11.5 4 14.3l8 7 8-7c2.8-2.8 3.1-6.4.7-8.9Z"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M5 16H3V3h12v2"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  </svg>
+  <a href="#works" class="skip-link">跳至作品</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="颜之语首页">
+        <span>颜之语</span><img src="./assets/seal.svg" width="21" height="26" alt="">
+        <small lang="en">YAN ZHI YU</small>
+      </a>
+      <nav id="nav" aria-label="主导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#works">作品集</a>
+        <a href="#process">定制流程</a>
+        <a href="#about">关于颜之语</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-button saved-link" aria-label="我的收藏" title="我的收藏" aria-haspopup="dialog">
+          <svg class="icon"><use href="#heart"/></svg><i hidden></i>
+        </button>
+        <button class="inquire" data-consult aria-haspopup="dialog">定制咨询 <svg class="icon"><use href="#diagonal"/></svg></button>
+        <button class="icon-button menu-button" aria-label="打开导航" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-label="推荐作品" aria-roledescription="轮播图">
+      <div id="paintings">
+        <picture class="slide active" data-id="peony">
+          <source media="(max-width: 700px)" srcset="./assets/peony-detail.webp">
+          <img src="./assets/peony.webp" alt="油画中盛开的浅杏色牡丹，层层花瓣映着浓绿枝叶" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" lang="en">Bespoke Art Studio</p>
+          <h1>以艺为语，<br>为你而作。</h1>
+          <p class="intro">油画<span>·</span>素描<span>·</span>镌刻<span>·</span>剪纸<span class="dash"></span>私人艺术定制</p>
+          <a class="cta" href="#works">探索作品 <svg class="icon"><use href="#right"/></svg></a>
+        </div>
+        <div class="hero-base">
+          <div class="pager">
+            <button class="round" data-dir="-1" aria-label="上一幅作品"><svg class="icon back"><use href="#right"/></svg></button>
+            <button class="round" data-dir="1" aria-label="下一幅作品"><svg class="icon"><use href="#right"/></svg></button>
+            <div class="counter" aria-hidden="true"><b id="number">01</b><i></i>04</div>
+          </div>
+          <button class="caption" data-detail="peony" aria-haspopup="dialog">
+            <span aria-live="polite" aria-atomic="true" id="caption">《春信》<i></i>布面油画</span>
+            <svg class="icon"><use href="#expand"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap collection" id="works" aria-labelledby="works-title">
+      <div class="section-head">
+        <h2 id="works-title">精选作品 <span lang="en">Selected Works</span></h2>
+        <div class="filters" role="group" aria-label="按艺术类别筛选">
+          <button aria-pressed="true">全部</button>
+          <button aria-pressed="false">油画</button>
+          <button aria-pressed="false">素描</button>
+          <button aria-pressed="false">镌刻</button>
+          <button aria-pressed="false">剪纸</button>
+        </div>
+      </div>
+      <div id="gallery" class="grid" aria-live="polite"></div>
+      <p class="disclosure">图中作品为 AI 生成的风格示意，材质、尺寸与构图可在定制时商定。</p>
+    </section>
+
+    <section id="process" class="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="process-title">定制流程 <span lang="en">The Process</span></h2>
+          <button class="text-link" data-consult>开始定制 <svg class="icon"><use href="#diagonal"/></svg></button>
+        </div>
+        <ol class="steps">
+          <li><span>01</span><h3>说说你的想法</h3><p>发来一张照片，或讲讲这份礼物想送给谁。也可以从喜欢的作品聊起。</p></li>
+          <li><span>02</span><h3>选定创作方案</h3><p>一起挑选材质、画幅与色调，确认构图方向、报价和交付时间。</p></li>
+          <li><span>03</span><h3>动笔与落刀</h3><p>按照商定的方案创作，在约定的阶段与你核对细节，完成作品。</p></li>
+          <li><span>04</span><h3>装裱与交付</h3><p>根据作品与陈列空间选择装裱或包装方式，确认收件信息后寄出。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="wrap about" aria-labelledby="about-title">
+      <img loading="lazy" src="./assets/studio.webp" width="1536" height="1024" alt="窗边的画笔、调色板与未完成的牡丹油画，工作室氛围示意图">
+      <div>
+        <p class="eyebrow" lang="en">About Yan Zhi Yu</p>
+        <h2 id="about-title">关于颜之语</h2>
+        <p>一幅画里，最重要的也许是远处那条小船。你和父亲第一次出海时，就坐着这样一条船。</p>
+        <p>颜之语专注于油画、素描、镌刻与剪纸定制。我们从这些只有你知道的细节开始，和你一起决定，哪一种颜色、线条或材质最适合讲述它。</p>
+        <button class="text-link" data-consult>聊聊你的故事 <svg class="icon"><use href="#diagonal"/></svg></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="signature" href="#home">颜之语 <small lang="en">YAN ZHI YU</small></a>
+      <button class="wechat" data-wechat title="复制微信号">微信咨询 <strong class="wx-number"></strong><svg class="icon"><use href="#copy"/></svg></button>
+      <a class="to-top" href="#home">回到顶部 <svg class="icon"><use href="#right"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="work-title">
+    <button class="icon-button close" aria-label="关闭作品详情" data-close><svg class="icon"><use href="#x"/></svg></button>
+    <div class="detail-layout">
+      <button class="art" aria-label="放大查看作品" aria-haspopup="dialog">
+        <img id="work-image" alt="">
+        <span class="enlarge"><svg class="icon"><use href="#expand"/></svg></span>
+      </button>
+      <div class="detail-text">
+        <p id="work-category" class="eyebrow"></p>
+        <h2 id="work-title"></h2>
+        <p id="work-desc"></p>
+        <p class="detail-note">AI 生成的风格示意图</p>
+        <div class="detail-actions">
+          <button class="cta" id="work-consult">定制此风格 <svg class="icon"><use href="#diagonal"/></svg></button>
+          <button class="round like" id="work-like"><svg class="icon"><use href="#heart"/></svg></button>
+        </div>
+        <div class="detail-nav"><button data-move="-1"><svg class="icon back"><use href="#right"/></svg>上一幅</button><button data-move="1">下一幅<svg class="icon"><use href="#right"/></svg></button></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="zoom" aria-label="作品大图">
+    <button class="icon-button close" data-close aria-label="退出大图"><svg class="icon"><use href="#x"/></svg></button>
+    <div class="zoom-scroll"><img id="large-image" alt=""></div>
+  </dialog>
+
+  <dialog id="saved" aria-labelledby="saved-title">
+    <button class="icon-button close" aria-label="关闭收藏" data-close><svg class="icon"><use href="#x"/></svg></button>
+    <h2 id="saved-title">我的收藏</h2>
+    <p class="hint" id="saved-hint"></p>
+    <div class="grid" id="saved-gallery"></div>
+    <button class="text-link" id="browse">浏览作品集 <svg class="icon"><use href="#right"/></svg></button>
+  </dialog>
+
+  <dialog id="consult" aria-labelledby="consult-title">
+    <button class="icon-button close" aria-label="关闭定制咨询" data-close><svg class="icon"><use href="#x"/></svg></button>
+    <p class="eyebrow" lang="en">Commission</p>
+    <h2 id="consult-title">定制咨询</h2>
+    <div class="contact-block">
+      <div><span>添加工作室微信</span><strong class="wx-number"></strong></div>
+      <button class="wechat" data-wechat>复制微信号 <svg class="icon"><use href="#copy"/></svg></button>
+    </div>
+    <form id="brief">
+      <div class="fields">
+        <label>艺术类别<select name="type">
+          <option>尚未决定</option><option>油画</option><option>素描</option><option>镌刻</option><option>剪纸</option>
+        </select></label>
+        <label>参考作品<select name="reference"></select></label>
+      </div>
+      <label>定制想法<textarea name="idea" rows="3" maxlength="600" placeholder="例如，想用家里的老照片为爸妈画一张结婚纪念日肖像。"></textarea></label>
+      <div class="fields">
+        <label>预算范围（选填）<input name="budget" maxlength="40" placeholder="例如，1000 元左右"></label>
+        <label>期望收到时间（选填）<input name="deadline" maxlength="40" placeholder="例如，五月前"></label>
+      </div>
+      <p class="hint">填写后复制需求单，粘贴到微信发给我们。本站不会自动发送或保存表单。</p>
+      <button type="submit" class="cta">复制定制需求单 <svg class="icon"><use href="#copy"/></svg></button>
+    </form>
+  </dialog>
+  <dialog id="manual" aria-labelledby="manual-title">
+    <button class="icon-button close" aria-label="关闭" data-close><svg class="icon"><use href="#x"/></svg></button>
+    <h3 id="manual-title">请长按或选中下方内容复制</h3>
+    <textarea readonly rows="7" aria-labelledby="manual-title"></textarea>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <noscript>请开启 JavaScript 以浏览作品集。定制咨询请添加微信 Dyl20439。</noscript>
+</body>
+</html>
