@@ -3,6 +3,11 @@
 const wechat = 'Dyl20439';
 const works = [
   {
+    id: 'sunset-ring', title: '叼住黄昏', category: '动物',
+    alt: '暖黄色的画布上，一只垂耳小黑狗侧着头，嘴里叼着一只彩色圆环',
+    story: '“等太阳落下去，我们就回家。”她把圆环抛向草地。小黑狗叼着它跑回来，远处那轮夕阳恰好嵌在环里。她伸手去接，它却轻轻往后退了一步。原来，只要把太阳叼稳了，就还能再玩一会儿。'
+  },
+  {
     id: 'ribbon', title: '瓶口的红结', category: '花卉',
     alt: '系着红丝带的玻璃瓶里插着几枝玫瑰，一枝花横卧在桌面',
     story: '搬家的最后一晚，母亲从空柜子里翻出一截红丝带。那是女儿小时候扎辫子用的。她把它系在花瓶上，试了两次，手指还记得当年那个蝴蝶结。第二天，女儿抱着这瓶花，第一个走进了新家。'
@@ -16,11 +21,6 @@ const works = [
     id: 'snow', title: '一蓝一绿', category: '动物',
     alt: '一只蓝绿异瞳的白猫从暗色背景里仰起头',
     story: '小满给白猫画肖像，蓝铅笔刚涂完一只眼睛就断了。她只好拿起绿色的，刚要落笔，又不放心地凑近看了看。白猫也仰起脸来。原来这么多年，她头一回把它的眼睛画对了。'
-  },
-  {
-    id: 'iris', title: '雨后翻页', category: '花卉',
-    alt: '紫色鸢尾斜伸在青绿、明黄与粉紫交错的色块之间',
-    story: '一场雨打湿了窗台上的画册。水沿着书脊往下淌，把前一页的晚霞洇进了后一页的池塘。等纸张晾干，那个总夹着书签的折角，开出了一朵深紫色的鸢尾。'
   },
   {
     id: 'garden', title: '闭园以后', category: '人物',
@@ -66,6 +66,11 @@ const works = [
     id: 'water-meter', title: '水表走了一圈', category: '风物',
     alt: '蓝色旧水表斜放在浅色纸面上，铜绿斑驳的表盖半开，露出红色指针',
     story: '老院子一直空着，水表上的红针却隔几天就挪一点。她以为管子漏了，特意赶早回去看。隔壁的婆婆正拎着水壶，给墙根那排葱浇水。“你妈临走时说，你回来吃面，少不了这一口。”'
+  },
+  {
+    id: 'iris', title: '雨后翻页', category: '花卉',
+    alt: '紫色鸢尾斜伸在青绿、明黄与粉紫交错的色块之间',
+    story: '一场雨打湿了窗台上的画册。水沿着书脊往下淌，把前一页的晚霞洇进了后一页的池塘。等纸张晾干，那个总夹着书签的折角，开出了一朵深紫色的鸢尾。'
   }
 ];
 const featured = ['blossoms', 'falls', 'moon', 'iris'];
@@ -345,3 +350,6 @@ function renderGallery() {
 renderGallery();
 refreshSaved();
 updateNavigation();
+
+const linkedWork = findWork(new URLSearchParams(location.search).get('work'));
+if (linkedWork) displayWork(linkedWork);
